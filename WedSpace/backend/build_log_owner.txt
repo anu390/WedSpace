@@ -1,0 +1,88 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< com.wedspace:backend >------------------------
+[INFO] Building WedSpace Backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ backend ---
+[INFO] Deleting C:\Users\happy\OneDrive\Desktop\m Hall\WedSpace\backend\target
+[INFO] 
+[INFO] >>> spring-boot:3.2.2:run (default-cli) > test-compile @ backend >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ backend ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 14 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ backend ---
+[INFO] skip non existing resourceDirectory C:\Users\happy\OneDrive\Desktop\m Hall\WedSpace\backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ backend ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.2.2:run (default-cli) < test-compile @ backend <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.2.2:run (default-cli) @ backend ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.2)
+
+2026-02-24T16:02:15.183+05:30  INFO 27108 --- [           main] com.wedspace.WedSpaceApplication         : Starting WedSpaceApplication using Java 23.0.1 with PID 27108 (C:\Users\happy\OneDrive\Desktop\m Hall\WedSpace\backend\target\classes started by happy in C:\Users\happy\OneDrive\Desktop\m Hall\WedSpace\backend)
+2026-02-24T16:02:15.195+05:30  INFO 27108 --- [           main] com.wedspace.WedSpaceApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-02-24T16:02:17.020+05:30  INFO 27108 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-24T16:02:17.126+05:30  INFO 27108 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 94 ms. Found 3 JPA repository interfaces.
+2026-02-24T16:02:18.084+05:30  INFO 27108 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-02-24T16:02:18.105+05:30  INFO 27108 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-24T16:02:18.105+05:30  INFO 27108 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.18]
+2026-02-24T16:02:18.197+05:30  INFO 27108 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-24T16:02:18.197+05:30  INFO 27108 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2755 ms
+2026-02-24T16:02:18.405+05:30  INFO 27108 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-24T16:02:18.499+05:30  INFO 27108 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.1.Final
+2026-02-24T16:02:18.550+05:30  INFO 27108 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-24T16:02:18.938+05:30  INFO 27108 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-24T16:02:18.987+05:30  INFO 27108 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-24T16:02:19.577+05:30  INFO 27108 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@e162a35
+2026-02-24T16:02:19.577+05:30  INFO 27108 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-24T16:02:19.642+05:30  WARN 27108 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-02-24T16:02:20.961+05:30  INFO 27108 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-24T16:02:21.069+05:30  INFO 27108 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-24T16:02:21.645+05:30  INFO 27108 --- [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-02-24T16:02:22.186+05:30  WARN 27108 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-24T16:02:22.441+05:30  INFO 27108 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@7c1a5092, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@24663d05, org.springframework.security.web.context.SecurityContextHolderFilter@6af6a3b, org.springframework.security.web.header.HeaderWriterFilter@3818609f, org.springframework.web.filter.CorsFilter@59c530b5, org.springframework.security.web.authentication.logout.LogoutFilter@340b7fca, com.wedspace.config.JwtAuthenticationFilter@317fa5dd, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@135fb22d, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@461e0652, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@26652743, org.springframework.security.web.session.SessionManagementFilter@701c092c, org.springframework.security.web.access.ExceptionTranslationFilter@c4fac3a, org.springframework.security.web.access.intercept.AuthorizationFilter@71a18feb]
+2026-02-24T16:02:22.685+05:30  INFO 27108 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-02-24T16:02:22.696+05:30  INFO 27108 --- [           main] com.wedspace.WedSpaceApplication         : Started WedSpaceApplication in 8.35 seconds (process running for 9.337)
+Hibernate: select b1_0.id,b1_0.booking_date,b1_0.created_at,b1_0.guest_count,b1_0.hall_id,b1_0.hold_expiry_time,b1_0.status,b1_0.total_price,b1_0.user_id from bookings b1_0 where b1_0.status=? and b1_0.hold_expiry_time<?
+Hibernate: select b1_0.id,b1_0.booking_date,b1_0.created_at,b1_0.guest_count,b1_0.hall_id,b1_0.hold_expiry_time,b1_0.status,b1_0.total_price,b1_0.user_id from bookings b1_0 where b1_0.status=? and b1_0.hold_expiry_time<?
+2026-02-24T16:07:24.480+05:30  INFO 27108 --- [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24T16:07:24.481+05:30  INFO 27108 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-02-24T16:07:24.484+05:30  INFO 27108 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+Hibernate: select u1_0.id from users u1_0 where u1_0.username=? limit ?
+Hibernate: insert into users (email,password,role,username) values (?,?,?,?)
+Hibernate: insert into halls (amenities,base_price,capacity,city,description,food_rate_per_person,image_url,name,neighborhood,owner_id,state,type) values (?,?,?,?,?,?,?,?,?,?,?,?)
+Hibernate: select u1_0.id,u1_0.email,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id from users u1_0 where u1_0.username=? limit ?
+Hibernate: select u1_0.id,u1_0.email,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  09:44 min
+[INFO] Finished at: 2026-02-24T16:11:49+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.2.2:run (default-cli) on project backend: Process terminated with exit code: -1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

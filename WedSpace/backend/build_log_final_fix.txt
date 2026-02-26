@@ -1,0 +1,96 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< com.wedspace:backend >------------------------
+[INFO] Building WedSpace Backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ backend ---
+[INFO] Deleting C:\Users\happy\OneDrive\Desktop\m Hall\WedSpace\backend\target
+[INFO] 
+[INFO] >>> spring-boot:3.2.2:run (default-cli) > test-compile @ backend >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ backend ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 16 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ backend ---
+[INFO] skip non existing resourceDirectory C:\Users\happy\OneDrive\Desktop\m Hall\WedSpace\backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ backend ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.2.2:run (default-cli) < test-compile @ backend <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.2.2:run (default-cli) @ backend ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.2)
+
+2026-02-24T16:20:53.740+05:30  INFO 25168 --- [           main] com.wedspace.WedSpaceApplication         : Starting WedSpaceApplication using Java 23.0.1 with PID 25168 (C:\Users\happy\OneDrive\Desktop\m Hall\WedSpace\backend\target\classes started by happy in C:\Users\happy\OneDrive\Desktop\m Hall\WedSpace\backend)
+2026-02-24T16:20:53.748+05:30  INFO 25168 --- [           main] com.wedspace.WedSpaceApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-02-24T16:20:57.170+05:30  INFO 25168 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-24T16:20:57.399+05:30  INFO 25168 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 192 ms. Found 3 JPA repository interfaces.
+2026-02-24T16:21:00.374+05:30  INFO 25168 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-02-24T16:21:00.423+05:30  INFO 25168 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-24T16:21:00.423+05:30  INFO 25168 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.18]
+2026-02-24T16:21:00.645+05:30  INFO 25168 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-24T16:21:00.650+05:30  INFO 25168 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 6633 ms
+2026-02-24T16:21:01.097+05:30  INFO 25168 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-24T16:21:01.236+05:30  INFO 25168 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.1.Final
+2026-02-24T16:21:01.337+05:30  INFO 25168 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-24T16:21:01.900+05:30  INFO 25168 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-24T16:21:01.985+05:30  INFO 25168 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-24T16:21:03.193+05:30  INFO 25168 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@62faf77
+2026-02-24T16:21:03.199+05:30  INFO 25168 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-24T16:21:03.398+05:30  WARN 25168 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-02-24T16:21:06.186+05:30  INFO 25168 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-24T16:21:06.461+05:30  INFO 25168 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-24T16:21:07.507+05:30  INFO 25168 --- [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-02-24T16:21:08.672+05:30  WARN 25168 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-24T16:21:09.321+05:30  INFO 25168 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@727d937a, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@130901fd, org.springframework.security.web.context.SecurityContextHolderFilter@25dd9eb6, org.springframework.security.web.header.HeaderWriterFilter@1f9a3640, org.springframework.web.filter.CorsFilter@659f5f32, org.springframework.security.web.authentication.logout.LogoutFilter@747795d7, com.wedspace.config.JwtAuthenticationFilter@65294247, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@5ccf1542, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@302fa67a, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@20fdd484, org.springframework.security.web.session.SessionManagementFilter@7f4ae871, org.springframework.security.web.access.ExceptionTranslationFilter@1c027237, org.springframework.security.web.access.intercept.AuthorizationFilter@5304ac92]
+2026-02-24T16:21:09.903+05:30  INFO 25168 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-02-24T16:21:09.924+05:30  INFO 25168 --- [           main] com.wedspace.WedSpaceApplication         : Started WedSpaceApplication in 17.896 seconds (process running for 19.869)
+Hibernate: select b1_0.id,b1_0.booking_date,b1_0.created_at,b1_0.guest_count,b1_0.hall_id,b1_0.hold_expiry_time,b1_0.status,b1_0.total_price,b1_0.user_id from bookings b1_0 where b1_0.status=? and b1_0.hold_expiry_time<?
+2026-02-24T16:23:37.823+05:30  INFO 25168 --- [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-24T16:23:37.823+05:30  INFO 25168 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-02-24T16:23:37.825+05:30  INFO 25168 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+Hibernate: select h1_0.id,h1_0.amenities,h1_0.base_price,h1_0.capacity,h1_0.city,h1_0.description,h1_0.food_rate_per_person,h1_0.image_url,h1_0.name,h1_0.neighborhood,h1_0.owner_id,h1_0.state,h1_0.type from halls h1_0 where (? is null or h1_0.city=?) and (? is null or h1_0.state=?) and (? is null or h1_0.type=?) and (? is null or h1_0.base_price<=?)
+Hibernate: select u1_0.id,u1_0.email,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select h1_0.id,h1_0.amenities,h1_0.base_price,h1_0.capacity,h1_0.city,h1_0.description,h1_0.food_rate_per_person,h1_0.image_url,h1_0.name,h1_0.neighborhood,h1_0.owner_id,h1_0.state,h1_0.type from halls h1_0 where (? is null or h1_0.city=?) and (? is null or h1_0.state=?) and (? is null or h1_0.type=?) and (? is null or h1_0.base_price<=?)
+Hibernate: select u1_0.id,u1_0.email,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select b1_0.id,b1_0.booking_date,b1_0.created_at,b1_0.guest_count,b1_0.hall_id,b1_0.hold_expiry_time,b1_0.status,b1_0.total_price,b1_0.user_id from bookings b1_0 where b1_0.status=? and b1_0.hold_expiry_time<?
+Hibernate: select h1_0.id,h1_0.amenities,h1_0.base_price,h1_0.capacity,h1_0.city,h1_0.description,h1_0.food_rate_per_person,h1_0.image_url,h1_0.name,h1_0.neighborhood,h1_0.owner_id,h1_0.state,h1_0.type from halls h1_0 where (? is null or h1_0.city=?) and (? is null or h1_0.state=?) and (? is null or h1_0.type=?) and (? is null or h1_0.base_price<=?)
+Hibernate: select u1_0.id,u1_0.email,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select h1_0.id,h1_0.amenities,h1_0.base_price,h1_0.capacity,h1_0.city,h1_0.description,h1_0.food_rate_per_person,h1_0.image_url,h1_0.name,h1_0.neighborhood,h1_0.owner_id,h1_0.state,h1_0.type from halls h1_0 where (? is null or h1_0.city=?) and (? is null or h1_0.state=?) and (? is null or h1_0.type=?) and (? is null or h1_0.base_price<=?)
+Hibernate: select u1_0.id,u1_0.email,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select h1_0.id,h1_0.amenities,h1_0.base_price,h1_0.capacity,h1_0.city,h1_0.description,h1_0.food_rate_per_person,h1_0.image_url,h1_0.name,h1_0.neighborhood,h1_0.owner_id,h1_0.state,h1_0.type from halls h1_0 where (? is null or h1_0.city=?) and (? is null or h1_0.state=?) and (? is null or h1_0.type=?) and (? is null or h1_0.base_price<=?)
+Hibernate: select h1_0.id,h1_0.amenities,h1_0.base_price,h1_0.capacity,h1_0.city,h1_0.description,h1_0.food_rate_per_person,h1_0.image_url,h1_0.name,h1_0.neighborhood,h1_0.owner_id,h1_0.state,h1_0.type from halls h1_0 where (? is null or h1_0.city=?) and (? is null or h1_0.state=?) and (? is null or h1_0.type=?) and (? is null or h1_0.base_price<=?)
+Hibernate: select u1_0.id,u1_0.email,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.id=?
+Hibernate: select u1_0.id,u1_0.email,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.email,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select h1_0.id,h1_0.amenities,h1_0.base_price,h1_0.capacity,h1_0.city,h1_0.description,h1_0.food_rate_per_person,h1_0.image_url,h1_0.name,h1_0.neighborhood,h1_0.owner_id,h1_0.state,h1_0.type from halls h1_0 where h1_0.owner_id=?
+Hibernate: select u1_0.id,u1_0.email,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.email,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.email,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.email,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select h1_0.id,h1_0.amenities,h1_0.base_price,h1_0.capacity,h1_0.city,h1_0.description,h1_0.food_rate_per_person,h1_0.image_url,h1_0.name,h1_0.neighborhood,h1_0.owner_id,h1_0.state,h1_0.type from halls h1_0 where h1_0.owner_id=?
+Hibernate: select h1_0.id,h1_0.amenities,h1_0.base_price,h1_0.capacity,h1_0.city,h1_0.description,h1_0.food_rate_per_person,h1_0.image_url,h1_0.name,h1_0.neighborhood,h1_0.owner_id,h1_0.state,h1_0.type from halls h1_0 where h1_0.owner_id=?
+Hibernate: select u1_0.id,u1_0.email,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.email,u1_0.password,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select h1_0.id,h1_0.amenities,h1_0.base_price,h1_0.capacity,h1_0.city,h1_0.description,h1_0.food_rate_per_person,h1_0.image_url,h1_0.name,h1_0.neighborhood,h1_0.owner_id,h1_0.state,h1_0.type from halls h1_0 where h1_0.owner_id=?
+Hibernate: select u1_0.id from users u1_0 where u1_0.username=? limit ?
+Hibernate: insert into users (email,password,role,username) values (?,?,?,?)
+Hibernate: insert into halls (amenities,base_price,capacity,city,description,food_rate_per_person,image_url,name,neighborhood,owner_id,state,type) values (?,?,?,?,?,?,?,?,?,?,?,?)
+Hibernate: select b1_0.id,b1_0.booking_date,b1_0.created_at,b1_0.guest_count,b1_0.hall_id,b1_0.hold_expiry_time,b1_0.status,b1_0.total_price,b1_0.user_id from bookings b1_0 where b1_0.status=? and b1_0.hold_expiry_time<?
